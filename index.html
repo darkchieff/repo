@@ -42,26 +42,22 @@
   .hero{text-align:center;margin-bottom:64px;}
   .brand{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:18px;color:var(--accent);background:var(--surface);border:1px solid var(--line-strong);box-shadow:0 0 0 6px rgba(94,234,212,0.04),0 12px 32px rgba(0,0,0,0.4);margin-bottom:24px;}
   h1{font-size:clamp(34px,7vw,52px);font-weight:700;letter-spacing:-0.03em;line-height:1.05;margin:0 0 12px;}
-  .lede{margin:0 auto 
-28px;max-width:440px;color:var(--muted);font-size:17px;line-height:1.5;}
+  .lede{margin:0 auto 28px;max-width:440px;color:var(--muted);font-size:17px;line-height:1.5;}
   .hero-actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;}
   .repo-url{margin:18px 0 0;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;color:var(--muted);}
 
   .group{margin-bottom:44px;}
   .group h2{margin:0 0 12px 4px;font-size:13px;font-weight:600;letter-spacing:0.04em;text-transform:uppercase;color:var(--muted);}
-  .list{background:var(--surface);border:1px solid 
-var(--line);border-radius:14px;overflow:hidden;}
+  .list{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
   .row{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 18px;transition:background 0.15s ease;}
   .row + .row{border-top:1px solid var(--line);}
   .row:hover{background:var(--surface-2);}
   .row-text{min-width:0;}
   .row-text strong{display:block;font-size:15px;font-weight:600;}
   .row-text span{display:block;margin-top:2px;font-size:13.5px;color:var(--muted);line-height:1.4;}
-  .chip{display:inline-block;margin-left:8px;padding:1px 
-7px;border:1px solid var(--line-strong);border-radius:999px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:500;color:var(--muted);vertical-align:1px;}
+  .chip{display:inline-block;margin-left:8px;padding:1px 7px;border:1px solid var(--line-strong);border-radius:999px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:500;color:var(--muted);vertical-align:1px;}
 
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex-shrink:0;padding:9px 16px;border-radius:10px;border:1px solid var(--line-strong);background:transparent;color:var(--text);font:inherit;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background 0.15s ease,border-color 0.15s ease,transform 0.1s 
-ease;}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;flex-shrink:0;padding:9px 16px;border-radius:10px;border:1px solid var(--line-strong);background:transparent;color:var(--text);font:inherit;font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background 0.15s ease,border-color 0.15s ease,transform 0.1s ease;}
   .btn:hover{background:rgba(255,255,255,0.06);border-color:rgba(255,255,255,0.26);}
   .btn:active{transform:scale(0.97);}
   .btn-primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);}
@@ -69,25 +65,21 @@ ease;}
   .btn:focus-visible,.link:focus-visible,#secret-door:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
 
   .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;}
-  
-.tile{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;transition:border-color 0.15s ease,transform 0.15s ease;}
+  .tile{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;transition:border-color 0.15s ease,transform 0.15s ease;}
   .tile:hover{border-color:var(--line-strong);transform:translateY(-2px);}
   .tile h3{margin:0 0 6px;font-size:16px;font-weight:600;}
   .tile p{margin:0 0 16px;flex:1;font-size:14px;line-height:1.5;color:var(--muted);}
   .link{align-self:flex-start;color:var(--accent);font-size:14px;font-weight:600;text-decoration:none;}
-  
-.link:hover{text-decoration:underline;text-underline-offset:3px;}
+  .link:hover{text-decoration:underline;text-underline-offset:3px;}
 
   footer{text-align:center;margin-top:64px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;}
 
-  /* hidden door: nearly invisible, shows a little on hover/focus */
+  /* hidden door: the footer text itself. Looks like plain text, opens the menu on tap/click. */
   #secret-door{
-    display:inline-block;margin-left:6px;background:none;border:0;padding:4px 6px;
-    color:var(--muted);font-family:inherit;font-size:13px;cursor:pointer;
-    opacity:0.04;transition:opacity 0.3s ease;
-  
-}
-  #secret-door:hover,#secret-door:focus-visible{opacity:0.7;}
+    display:inline-block;background:none;border:0;margin:-14px 0;padding:14px 28px;
+    color:inherit;font:inherit;cursor:default;-webkit-tap-highlight-color:transparent;
+    -webkit-appearance:none;appearance:none;touch-action:manipulation;
+  }
 
   @media (max-width:520px){
     main{padding-top:48px;}
@@ -100,15 +92,13 @@ ease;}
     display:none;position:fixed;inset:0;z-index:20;overflow-y:auto;
     background:#000;color:#fcee09;
     font-family:'Perfect DOS VGA 437','Consolas','Courier New',monospace;
-    
-font-size:clamp(12px,3.4vw,16px);line-height:1.35;
+    font-size:clamp(12px,3.4vw,16px);line-height:1.35;
   }
   #menu-page.open{display:block;}
   #menu-page::after{content:'';position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(255,255,255,0.025) 0,rgba(255,255,255,0.025) 1px,transparent 1px,transparent 3px);}
   .term{max-width:720px;margin:0 auto;padding:54px 14px 80px;min-height:100%;cursor:text;}
   #term-out div{white-space:pre-wrap;word-break:break-word;min-height:1.35em;}
-  #term-out 
-.hi{color:#fff;}
+  #term-out .hi{color:#fff;}
   #term-out .cy{color:#00f0ff;}
   #term-out .yl{color:#ffb300;}
   #term-out .mg{color:#ff2a55;}
@@ -117,21 +107,18 @@ font-size:clamp(12px,3.4vw,16px);line-height:1.35;
   .term-line .prompt{color:#fcee09;white-space:pre;}
   #term-in{flex:1;min-width:0;background:transparent;border:0;outline:0;color:#fff;font:inherit;caret-color:#fff;padding:0;text-transform:uppercase;}
   #term-keys{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;}
-  #term-keys button,.menu-ctrl button{background:#000;color:#fcee09;border:1px solid 
-#fcee09;font:inherit;font-size:12px;padding:5px 10px;cursor:pointer;border-radius:0;}
+  #term-keys button,.menu-ctrl button{background:#000;color:#fcee09;border:1px solid #fcee09;font:inherit;font-size:12px;padding:5px 10px;cursor:pointer;border-radius:0;}
   #term-keys button:hover,.menu-ctrl button:hover{background:#fcee09;color:#000;}
   .menu-ctrl{position:fixed;top:10px;right:10px;display:flex;gap:8px;z-index:21;}
   .menu-ctrl button{background:#000;}
 
   #lx-pane{touch-action:manipulation;overscroll-behavior:none;display:none;position:fixed;inset:44px 0 0 0;background:#000;flex-direction:column;z-index:19;}
-  
-#lx-host{flex:1;min-height:0;width:100%;padding:4px 6px;overflow:hidden;}
+  #lx-host{flex:1;min-height:0;width:100%;padding:4px 6px;overflow:hidden;}
   #lx-keys{display:flex;flex-wrap:wrap;gap:6px;padding:6px;border-top:1px solid #333;background:#000;}
   #lx-keys button{background:#000;color:#fcee09;border:1px solid #fcee09;font:inherit;font-size:12px;padding:6px 10px;cursor:pointer;border-radius:0;}
   #lx-keys button.on,#lx-keys button:active{background:#fcee09;color:#000;}
 
-  
-#lx-net{margin-left:auto;font-size:12px;color:#7a7a7a;align-self:center;}
+  #lx-net{margin-left:auto;font-size:12px;color:#7a7a7a;align-self:center;}
   #lx-login{display:none;font-size:12px;color:#00f0ff;align-self:center;}
   #term-out a{color:#00f0ff;}
 
@@ -139,12 +126,10 @@ font-size:clamp(12px,3.4vw,16px);line-height:1.35;
   #breach{display:none;min-height:100%;background:radial-gradient(ellipse at 50% 0%,rgba(252,238,9,0.07),transparent 60%),#050805;}
   .br-wrap{max-width:760px;margin:0 auto;padding:64px 14px 40px;}
   .br-tag{color:#00f0ff;letter-spacing:3px;font-size:12px;}
-  
-.br-title{font-size:clamp(30px,9vw,56px);color:#fcee09;letter-spacing:4px;margin:12px 0;text-shadow:0 0 10px rgba(252,238,9,0.5),2px 0 #ff2a55,-2px 0 #00f0ff;animation:brflick 3s infinite;}
+  .br-title{font-size:clamp(30px,9vw,56px);color:#fcee09;letter-spacing:4px;margin:12px 0;text-shadow:0 0 10px rgba(252,238,9,0.5),2px 0 #ff2a55,-2px 0 #00f0ff;animation:brflick 3s infinite;}
   @keyframes brflick{0%,92%,100%{opacity:1}94%{opacity:.55}96%{opacity:1}98%{opacity:.7}}
   .br-sub{color:#9a9640;margin:0 0 26px;line-height:1.5;}
-  .br-btn{background:#fcee09;color:#000;border:0;padding:13px 30px;font:inherit;font-weight:bold;letter-spacing:4px;cursor:pointer;clip-path:polygon(0 0,calc(100% - 
-12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));}
+  .br-btn{background:#fcee09;color:#000;border:0;padding:13px 30px;font:inherit;font-weight:bold;letter-spacing:4px;cursor:pointer;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px));}
   .br-btn:active{background:#00f0ff;}
   .br-head{display:flex;justify-content:space-between;align-items:baseline;color:#fcee09;letter-spacing:3px;border-bottom:1px solid #fcee09;padding-bottom:6px;}
   #br-time{font-size:22px;color:#00f0ff;}
@@ -152,33 +137,29 @@ font-size:clamp(12px,3.4vw,16px);line-height:1.35;
   #br-bar i{display:block;height:100%;width:100%;background:#fcee09;}
   .br-cols{display:flex;flex-wrap:wrap;gap:14px;}
   .br-main{flex:1 1 270px;}
-  .br-side{flex:1 1 
-230px;display:flex;flex-direction:column;gap:14px;}
+  .br-side{flex:1 1 230px;display:flex;flex-direction:column;gap:14px;}
   .br-box{border:1px solid rgba(252,238,9,0.45);padding:10px;background:rgba(252,238,9,0.04);}
   .br-box h4{margin:0 0 8px;font-size:11px;letter-spacing:2px;color:#00f0ff;font-weight:normal;}
   #br-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;}
   .bc{aspect-ratio:1;min-height:44px;background:#000;color:#fcee09;border:1px solid transparent;font:inherit;font-size:clamp(15px,4.6vw,21px);padding:0;cursor:default;}
-  
-.bc.live{border-color:#fcee09;background:rgba(252,238,9,0.14);cursor:pointer;}
+  .bc.live{border-color:#fcee09;background:rgba(252,238,9,0.14);cursor:pointer;}
   .bc.dim{color:#6b6710;}
   .bc.used{color:#2a2805;text-decoration:line-through;}
   #br-buf{display:flex;gap:4px;flex-wrap:wrap;}
   .bs{width:40px;height:40px;border:1px solid #fcee09;text-align:center;line-height:38px;color:#fff;}
   .dm{margin-bottom:10px;}
   .dm small{display:block;color:#7c7820;font-size:10px;letter-spacing:2px;margin-bottom:3px;}
-  .dm 
-.cd{display:inline-block;min-width:30px;text-align:center;margin-right:4px;padding:3px 2px;border:1px solid #6b6710;color:#fcee09;}
+  .dm .cd{display:inline-block;min-width:30px;text-align:center;margin-right:4px;padding:3px 2px;border:1px solid #6b6710;color:#fcee09;}
   .dm .cd.hit{background:#00f0ff;border-color:#00f0ff;color:#000;}
   .dm.done small{color:#00f0ff;}
   .dm.done .cd{border-color:#00f0ff;color:#00f0ff;background:transparent;}
   #br-msg{margin-top:16px;min-height:40px;letter-spacing:2px;}
   #br-msg .ok{color:#00f0ff;font-size:18px;}
   #br-msg .bad{color:#ff2a55;font-size:16px;margin-bottom:10px;}
-  @media (prefers-reduced-motion: reduce){ 
-.br-title{animation:none;} }
+  @media (prefers-reduced-motion: reduce){ .br-title{animation:none;} }
 
   @media (prefers-reduced-motion: reduce){
-    .row,.tile,.btn,#secret-door{transition:none;}
+    .row,.tile,.btn{transition:none;}
     .tile:hover{transform:none;}
   }
 </style>
@@ -188,8 +169,7 @@ font-size:clamp(12px,3.4vw,16px);line-height:1.35;
 <main>
   <header class="hero">
     <div class="brand" aria-hidden="true">
-      <svg width="30" height="30" viewBox="0 0 32 32" fill="none"><path d="M16 2l12 7v14l-12 7L4 23V9z" stroke="currentColor" stroke-width="1.8" 
-stroke-linejoin="round"/><path d="M16 9l6 3.5v7L16 23l-6-3.5v-7z" fill="currentColor"/></svg>
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="none"><path d="M16 2l12 7v14l-12 7L4 23V9z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 9l6 3.5v7L16 23l-6-3.5v-7z" fill="currentColor"/></svg>
     </div>
     <h1>DarkChief</h1>
     <p class="lede">Repository and resources for jailbroken iOS devices.</p>
@@ -197,8 +177,7 @@ stroke-linejoin="round"/><path d="M16 9l6 3.5v7L16 23l-6-3.5v-7z" fill="currentC
       <a class="btn btn-primary" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://chuckles66.github.io/repo">Add to Cydia</a>
       <a class="btn" href="installer://url/https://cydia.saurik.com/api/share#?source=https://chuckles66.github.io/repo">Add to Installer</a>
     </div>
-    <p 
-class="repo-url">chuckles66.github.io/repo</p>
+    <p class="repo-url">chuckles66.github.io/repo</p>
   </header>
 
   <section class="group" aria-labelledby="h-sources">
@@ -208,8 +187,7 @@ class="repo-url">chuckles66.github.io/repo</p>
         <div class="row-text"><strong>Installer</strong><span>Package manager &middot; AppTapp repo</span></div>
         <a class="btn" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://apptapp.me/repo/">Add</a>
       </div>
-      <div 
-class="row">
+      <div class="row">
         <div class="row-text"><strong>Zebra</strong><span>Package manager &middot; Zebra repo</span></div>
         <a class="btn" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://getzbra.com/repo/">Add</a>
       </div>
@@ -230,8 +208,7 @@ class="row">
       </article>
       <article class="tile">
         <h3>Old Package</h3>
-        <p>Minimal sample package. Simulates legacy compatibility, 
-incompatible with iOS below 7.0.</p>
+        <p>Minimal sample package. Simulates legacy compatibility, incompatible with iOS below 7.0.</p>
         <a class="link" href="depictions/?p=com.supermamon.oldpackage">View details &rarr;</a>
       </article>
     </div>
@@ -241,8 +218,7 @@ incompatible with iOS below 7.0.</p>
     <h2 id="h-downloads">Downloads</h2>
     <div class="list">
       <div class="row">
-        <div class="row-text"><strong>unc0ver 5.3.1</strong><span>Jailbreak for iOS 11.0&ndash;13.5<span 
-class="chip">.ipa</span></span></div>
+        <div class="row-text"><strong>unc0ver 5.3.1</strong><span>Jailbreak for iOS 11.0&ndash;13.5<span class="chip">.ipa</span></span></div>
         <a class="btn" href="https://unc0ver.dev/downloads/5.3.1/72004596b31ba3eae886ac6cc781725879d3b7a4/unc0ver_5.3.1.ipa">Download</a>
       </div>
       <div class="row">
@@ -250,27 +226,24 @@ class="chip">.ipa</span></span></div>
         <a class="btn" href="itms-services://?action=download-manifest&amp;url=https://file.ipa-apps.me/plist/ChimeraJB_lol.plist">Download</a>
       </div>
       <div class="row">
-        <div 
-class="row-text"><strong>iOS / iPadOS 14</strong><span>AppleSeed developer profile<span class="chip">.mobileconfig</span></span></div>
+        <div class="row-text"><strong>iOS / iPadOS 14</strong><span>AppleSeed developer profile<span class="chip">.mobileconfig</span></span></div>
         <a class="btn" href="https://chuckles66.github.io/repo/iOS_iPadOS_14_AppleSeed_Profile.mobileconfig">Download</a>
       </div>
       <div class="row">
         <div class="row-text"><strong>iOS 16 Beta</strong><span>Developer profile<span class="chip">.mobileconfig</span></span></div>
-        <a class="btn" href="https://github.com/darkchieff/repo/raw/gh-pages/iOS_16_Beta_Profile.mobileco
-nfig">Download</a>
+        <a class="btn" href="https://github.com/darkchieff/repo/raw/gh-pages/iOS_16_Beta_Profile.mobileconfig">Download</a>
       </div>
     </div>
   </section>
 
-  <footer>&copy; DarkChief<button id="secret-door" aria-label="Menu">&#9702;</button></footer>
+  <footer><button id="secret-door" type="button">&copy; DarkChief</button></footer>
 </main>
 
 <!-- ========== HIDDEN MENU PAGE (DOS terminal) ========== -->
 <div id="menu-page" aria-hidden="true">
   <div class="menu-ctrl">
     <button id="menu-mute">♪ SOUND: ON</button>
-    <button 
-id="menu-back">EXIT</button>
+    <button id="menu-back">EXIT</button>
   </div>
   <div id="breach">
     <div class="br-wrap">
@@ -280,8 +253,7 @@ id="menu-back">EXIT</button>
         <p class="br-sub">Hostile subnet. Breach the node to reach the terminal.<br>Pick codes to fill the buffer. Match all three sequences before time runs out.</p>
         <button id="br-start" class="br-btn" type="button">JACK IN</button>
       </div>
-      <div id="br-game" 
-style="display:none">
+      <div id="br-game" style="display:none">
         <div class="br-head"><span>BREACH PROTOCOL</span><span id="br-time">60.0</span></div>
         <div id="br-bar"><i></i></div>
         <div class="br-cols">
@@ -290,8 +262,7 @@ style="display:none">
             <div class="br-box"><h4>BUFFER</h4><div id="br-buf"></div></div>
             <div class="br-box"><h4>SEQUENCE REQUIRED TO UPLOAD</h4><div id="br-dm"></div></div>
           </div>
-        
-</div>
+        </div>
         <div id="br-msg"></div>
       </div>
     </div>
@@ -301,8 +272,7 @@ style="display:none">
     <div id="lx-keys">
       <button data-k="esc">ESC</button><button data-k="tab">TAB</button><button data-k="ctrl" id="lx-ctrl">CTRL</button>
       <button data-k="up">&uarr;</button><button data-k="down">&darr;</button><button data-k="left">&larr;</button><button data-k="right">&rarr;</button>
-      <button data-k="dos">DOS</button><button 
-data-k="net">NET</button>
+      <button data-k="dos">DOS</button><button data-k="net">NET</button>
       <span id="lx-net">NET: off</span><a id="lx-login" href="#" target="_blank" rel="noopener">TAILSCALE LOGIN</a>
     </div>
   </div>
@@ -322,8 +292,7 @@ window.stopSynth = function(){};
 /* ---------- Hidden menu page + Betrayal.ogg ---------- */
 (function(){
   const page  = document.getElementById('menu-page');
-  const audio = 
-document.getElementById('menu-audio');
+  const audio = document.getElementById('menu-audio');
   const door  = document.getElementById('secret-door');
   const back  = document.getElementById('menu-back');
   const mute  = document.getElementById('menu-mute');
@@ -333,8 +302,7 @@ document.getElementById('menu-audio');
   let cur = audio;
 
   const BASE = 'https://darkchieff.github.io/Betrayal';
-  const canOgg = !!audio.canPlayType('audio/ogg; 
-codecs="vorbis"');
+  const canOgg = !!audio.canPlayType('audio/ogg; codecs="vorbis"');
   const order = canOgg ? ['ogg','mp3'] : ['mp3','ogg'];
   let tried = 0;
 
@@ -346,8 +314,7 @@ codecs="vorbis"');
   audio.addEventListener('error', ()=>{
     console.warn('Audio failed:', audio.src, audio.error);
     if(tried < order.length - 1){ tried++; setSrc(); if(page.classList.contains('open')) tryPlay(); }
-    else label('SOUND FAILED TO 
-LOAD');
+    else label('SOUND FAILED TO LOAD');
   });
   audio.addEventListener('playing', ()=>label('SOUND: ON'));
 
@@ -361,8 +328,7 @@ LOAD');
           const once = ()=>{ if(page.classList.contains('open') && !muted) cur.play().catch(()=>{}); };
           document.addEventListener('pointerdown', once, {once:true});
         }
-      
-});
+      });
     }
   }
 
@@ -374,8 +340,7 @@ LOAD');
   let hTried = 0, hackReady = false;
   function setHackSrc(){ hack.src = 'hack.' + hackOrder[hTried]; }
   hack.addEventListener('playing', ()=>label('SOUND: ON'));
-  hack.addEventListener('error', 
-()=>{
+  hack.addEventListener('error', ()=>{
     if(hTried < hackOrder.length - 1){ hTried++; setHackSrc(); if(cur === hack) tryPlay(); }
     else { console.warn('hack track not found, using main track'); if(cur === hack){ cur = audio; tryPlay(); } }
   });
@@ -387,8 +352,7 @@ LOAD');
   };
 
   function openMenu(){
-    if(window.stopSynth) 
-window.stopSynth();
+    if(window.stopSynth) window.stopSynth();
     page.classList.add('open');
     page.setAttribute('aria-hidden','false');
     document.documentElement.style.overflow = 'hidden';
@@ -400,8 +364,7 @@ window.stopSynth();
   function closeMenu(){
     page.classList.remove('open');
     page.setAttribute('aria-hidden','true');
-    document.documentElement.style.overflow = 
-'';
+    document.documentElement.style.overflow = '';
     audio.pause();
     audio.currentTime = 0;
     hack.pause();
@@ -414,8 +377,7 @@ window.stopSynth();
 
   mute.addEventListener('click', ()=>{
     muted = !muted;
-    if(muted){ cur.pause(); mute.textContent = '♪ SOUND: OFF'; 
-}
+    if(muted){ cur.pause(); mute.textContent = '♪ SOUND: OFF'; }
     else { tryPlay(); mute.textContent = '♪ SOUND: ON'; }
   });
 
@@ -425,8 +387,7 @@ window.stopSynth();
 
   window.addEventListener('popstate', ()=>{
     if(location.hash === '#menu') openMenu();
-    else if(page.classList.contains('open')) 
-closeMenu();
+    else if(page.classList.contains('open')) closeMenu();
   });
 
   if(location.hash === '#menu') openMenu();
@@ -438,12 +399,10 @@ closeMenu();
   const out  = document.getElementById('term-out');
   const inp  = document.getElementById('term-in');
   const W = 40;
-  const MENU = 
-{
+  const MENU = {
     STARTERS: [['Loaded Nachos','6.50','Cheese, jalapenos, salsa, soured cream'],['Garlic Bread','4.00','With or without mozzarella'],['Soup of the Day','5.00','Crusty roll. Ask what is in the pot']],
     MAINS: [['The Chief Burger','11.50','Double beef, cheddar, pickles, chips'],['Crispy Chicken Wrap','9.00','Buttermilk chicken, sweet chilli mayo'],['Mushroom Stroganoff','10.50','Paprika cream sauce, rice (veg)'],['Fish & Chips','12.00','Beer-battered cod, mushy peas'],['Margherita Pizza','9.50','Stone-baked, mozzarella, basil']],
-    DESSERTS: [['Sticky Toffee 
-Pudding','5.50','Custard or vanilla ice cream'],['Chocolate Brownie','5.00','Fudgy centre, ice cream']],
+    DESSERTS: [['Sticky Toffee Pudding','5.50','Custard or vanilla ice cream'],['Chocolate Brownie','5.00','Fudgy centre, ice cream']],
     DRINKS: [['Fresh Lemonade','3.00',''],['Milkshake','4.50','Vanilla, chocolate or strawberry'],['Pot of Tea','2.50','']]
   };
   let timers = [];
@@ -454,8 +413,7 @@ Pudding','5.50','Custard or vanilla ice cream'],['Chocolate Brownie','5.00','Fud
     d.textContent = text;
     out.appendChild(d);
     page.scrollTop = page.scrollHeight;
-  
-}
+  }
   function row(n, p){
     const price = '\u00a3' + p;
     return n + ' ' + '.'.repeat(Math.max(2, W - n.length - price.length - 2)) + ' ' + price;
@@ -469,8 +427,7 @@ Pudding','5.50','Custard or vanilla ice cream'],['Chocolate Brownie','5.00','Fud
     });
   }
   const ARTICLES = [
-    ['THREES','Rule of 3s - survival priorities','priorities order basics air shelter water 
-food',[
+    ['THREES','Rule of 3s - survival priorities','priorities order basics air shelter water food',[
       '- 3 minutes without air (or in icy water)',
       '- 3 hours without shelter in harsh weather',
       '- 3 days without water',
@@ -478,97 +435,83 @@ food',[
       'Work in that order: safety, shelter, water, fire, signal, then food.']],
     ['WATER','Finding and purifying water','water drink thirst purify boil filter dehydration rain dew snow stream tablets',[
       '- Aim for 2-3 L a day, more in heat. Dark urine, headache and dizziness mean you are dehydrated.',
-      '- Sources: moving streams, rain, dew mopped up with cloth, melted snow or 
-ice.',
+      '- Sources: moving streams, rain, dew mopped up with cloth, melted snow or ice.',
       '- Clear water is not safe water. Strain cloudy water through cloth, then treat it.',
       '- Treat: rolling boil for 1 minute (3 minutes above ~2,000 m / 6,500 ft), or use a filter and/or purification tablets as per the label.',
       '- Do not drink seawater, urine or alcohol.',
       '- Do not ration water by sipping. Ration sweat instead: rest in shade, travel in cool hours.']],
     ['FIRE','Making and keeping a fire','fire lighter tinder kindling fuel ferro rod matches warmth cooking',[
-      '- Gather ALL materials before lighting: tinder (catches the spark), kindling (pencil to thumb thick), 
-fuel (wrist thick and up).',
+      '- Gather ALL materials before lighting: tinder (catches the spark), kindling (pencil to thumb thick), fuel (wrist thick and up).',
       '- Tinder: dry grass, birch bark, fatwood, shredded dry inner bark, cotton wool with petroleum jelly.',
       '- Dead standing wood is drier than wood on the ground. Dry wood snaps cleanly; damp wood bends.',
       '- Wet or snowy ground: build on a platform of logs or flat rocks.',
       '- Teepee lay lights fast. Log cabin lay burns long.',
       '- Ferro rod: hold the rod still against the tinder and pull the striker back along it.',
       '- Clear a 3 m (10 ft) circle, keep water close, and drown ashes fully before leaving.']],
-    ['SHELTER','Building a shelter','shelter tent debris hut lean-to snow cave insulation 
-camp site',[
+    ['SHELTER','Building a shelter','shelter tent debris hut lean-to snow cave insulation camp site',[
       '- Pick a spot: flat, dry, out of the wind. Avoid dead branches overhead, gullies, flood plains and animal trails.',
       '- Insulate from the ground first. It steals heat faster than the air does. Use 15 cm (6 in) or more of leaves, boughs or your pack.',
       '- Small is warm. A debris hut just big enough for your body, with walls about 60 cm (2 ft) thick, holds heat well.',
       '- Lean-to: ridge pole on supports, branches along one side, cover with bark, leaves or a tarp. Face away from wind.',
-      '- Snow trench or cave: add a vent hole, keep the entrance lower than the sleeping platform, and never in avalanche 
-terrain.']],
+      '- Snow trench or cave: add a vent hole, keep the entrance lower than the sleeping platform, and never in avalanche terrain.']],
     ['COLD','Hypothermia and frostbite','cold hypothermia frostbite freezing warm shivering wet winter',[
       '- Early signs: shivering, numb hands, and the umbles (stumbles, mumbles, fumbles, grumbles).',
       '- Treat: get out of wind and wet, remove wet clothes, insulate from the ground, wrap the core in dry layers or a sleeping bag, give warm sweet drinks if fully alert. Handle gently.',
       '- Shivering that stops, or drowsiness and confusion, is severe. Get emergency help. Do not rub limbs or give alcohol.',
-      '- Prevent: wicking + insulating + shell layers, avoid cotton, stay dry, eat and drink, avoid 
-sweating.',
+      '- Prevent: wicking + insulating + shell layers, avoid cotton, stay dry, eat and drink, avoid sweating.',
       '- Frostbite: numb, waxy, pale skin. Do not thaw if it could refreeze. Rewarm in warm (37-39 C), not hot, water.',
       'General information only. Seek medical help.']],
     ['HEAT','Heat exhaustion and heat stroke','heat stroke exhaustion hot sun dehydration cramps cooling',[
       '- Exhaustion: heavy sweating, headache, nausea, cramps. Rest in shade, sip water with salts, cool the skin.',
-      '- Heat stroke is an emergency: confusion, hot red skin, no longer sweating properly, temperature above 40 C. Cool fast (wet cloths, shade, fanning, immersion) and get 
-help.',
+      '- Heat stroke is an emergency: confusion, hot red skin, no longer sweating properly, temperature above 40 C. Cool fast (wet cloths, shade, fanning, immersion) and get help.',
       '- Prevent: travel at dawn and dusk, cover skin, wear a hat, drink regularly.',
       'General information only. Seek medical help.']],
     ['BLEED','Bleeding and basic first aid','first aid bleeding wound tourniquet bandage burn sprain infection injury',[
       '- Check the scene is safe. Call for help if you can.',
       '- Severe bleeding: firm direct pressure with cloth. Do not lift it to peek; add more layers on top and bandage tightly.',
-      '- Limb bleeding that will not stop: tourniquet 5-8 cm (2-3 in) above the wound, not on a joint. Tighten until bleeding stops, note the time, do not remove 
-it.',
+      '- Limb bleeding that will not stop: tourniquet 5-8 cm (2-3 in) above the wound, not on a joint. Tighten until bleeding stops, note the time, do not remove it.',
       '- Do not pull out embedded objects. Pad around them.',
       '- Minor wounds: rinse with clean (treated) water, cover. Watch for redness, heat, swelling, pus, fever.',
       '- Burns: cool under running water for 20 minutes. No ice, no butter.',
       '- Sprains: rest, ice if available, compress, elevate.',
       'A first-aid course beats any text. Take one.']],
     ['SIGNAL','Signalling for rescue','signal rescue whistle mirror sos flare phone help beacon plb',[
-      '- Rule of 3: three whistle blasts, three fires in a triangle, three flashes. It is the universal distress 
-call.',
+      '- Rule of 3: three whistle blasts, three fires in a triangle, three flashes. It is the universal distress call.',
       '- A whistle carries further than your voice and costs no energy.',
       '- Day: mirror flashes, bright cloth, big contrasting ground signs (SOS or X, letters 3 m or larger), smoke from green boughs on a fire.',
       '- Night: fire, torch, phone light.',
       '- Phone: airplane mode and low brightness to save battery. Texts can get through when calls cannot. Use satellite SOS or a PLB if you have one.',
       '- Before leaving home, tell someone your route and return time.']],
-    ['NAV','Navigation without GPS','navigation compass map sun stars shadow stick north direction 
-polaris',[
+    ['NAV','Navigation without GPS','navigation compass map sun stars shadow stick north direction polaris',[
       '- Shadow stick: plant a stick, mark the shadow tip, wait 15 minutes, mark again. The line from first to second mark runs roughly west to east.',
       '- Sun rises roughly east and sets roughly west. At midday it is south of you in the northern hemisphere, north in the southern.',
       '- Night, north: Polaris sits above the end of the Big Dipper bowl. South: extend the long axis of the Southern Cross.',
       '- Map and compass: set the declination, follow handrails (rivers, ridges, trails), take back bearings.',
-      '- Downhill and downstream usually lead to people, but watch for cliffs and 
-waterfalls.']],
+      '- Downhill and downstream usually lead to people, but watch for cliffs and waterfalls.']],
     ['LOST','Lost? Stay or go','lost stop stay put decision search rescue trail panic',[
       '- S.T.O.P.: Stop. Think. Observe. Plan.',
       '- Stay put if: someone knows your plan, you are hurt, night or bad weather is coming, or you are near a trail or road. Stationary people are found far faster.',
       '- Move only if: nobody expects you, you know a safe route, or you are in danger.',
       '- If you move: mark your route, note landmarks, stay on trails and drainages you can identify.',
       '- Then set up shelter, water, fire and signals before anything else.']],
-    ['FOOD','Food in the wild','food eat plants mushrooms fish insects 
-hunting forage calories',[
+    ['FOOD','Food in the wild','food eat plants mushrooms fish insects hunting forage calories',[
       '- Food is the lowest priority. You can go weeks without it.',
       '- Do not eat plants or mushrooms you cannot identify with certainty. Many deadly ones look like edible ones. The universal edibility test is unreliable. Avoid it.',
       '- Learn a few local edible plants beforehand from a local guide or field guide.',
       '- Safer options: fish, small trapped game, well-known insects. Cook everything fully.',
       '- Do not eat a lot without water. Digestion uses water.']],
     ['KIT','Survival kit and Ten Essentials','kit pack gear essentials emergency preparedness home supplies power outage',[
-      '- Ten Essentials: navigation, 
-headlamp, sun protection, first aid, knife or multitool, fire starter, shelter (emergency bivvy), extra food, extra water, extra clothes.',
+      '- Ten Essentials: navigation, headlamp, sun protection, first aid, knife or multitool, fire starter, shelter (emergency bivvy), extra food, extra water, extra clothes.',
       '- Add: whistle, power bank, cordage, duct tape, ID, personal medication.',
       '- Home, 3 days minimum: 4 L (1 gallon) of water per person per day, non-perishable food, torch, radio, first aid, medication, power bank, copies of documents.']],
     ['WILDLIFE','Wildlife encounters','wildlife bear snake tick animals bite attack',[
       '- Never feed wildlife. Store food away from where you sleep.',
-      '- Bears: stay calm, speak firmly, back away slowly, do not run. Carry bear spray where advised. Brown/grizzly contact defensive: 
-play dead (face down, hands on neck). Black bear, or any attack that continues: fight back.',
+      '- Bears: stay calm, speak firmly, back away slowly, do not run. Carry bear spray where advised. Brown/grizzly contact defensive: play dead (face down, hands on neck). Black bear, or any attack that continues: fight back.',
       '- Snakes: give them space. If bitten: stay calm, keep the limb still, remove tight items, get emergency help. Do not cut, suck or tourniquet.',
       '- Ticks: check your body daily; remove with tweezers pulling straight out.']]
   ];
   const STOP = ['how','to','the','do','i','a','an','in','of','and','for','what','is','can','my','on','or','with'];
-  function tokens(t){ return t.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>1 && STOP.indexOf(w) < 0); 
-}
+  function tokens(t){ return t.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>1 && STOP.indexOf(w) < 0); }
 
   function searchArticles(q){
     const ts = tokens(q);
@@ -581,8 +524,7 @@ play dead (face down, hands on neck). Black bear, or any attack that continues: 
       return {a:a, sc:sc, hit:hit};
     });
     let res = scored.filter(r=>r.hit === ts.length);
-    if(!res.length && ts.length > 1) 
-res = scored.filter(r=>r.hit > 0);
+    if(!res.length && ts.length > 1) res = scored.filter(r=>r.hit > 0);
     return res.sort((x,y)=>y.sc - x.sc).map(r=>r.a);
   }
   function showArticle(a){
@@ -595,8 +537,7 @@ res = scored.filter(r=>r.hit > 0);
   function doSearch(q, quiet){
     if(!q){ print('Usage: SEARCH <words>   e.g. SEARCH purify water', 'mg'); return true; }
     const res = searchArticles(q);
-    if(!res.length){ if(!quiet) print('No matches for: ' + q, 'mg'); return 
-false; }
+    if(!res.length){ if(!quiet) print('No matches for: ' + q, 'mg'); return false; }
     if(res.length === 1){ showArticle(res[0]); return true; }
     print(res.length + ' match(es):', 'cy');
     res.forEach(a=>print('  ' + a[0].padEnd(9) + a[1], 'hi'));
@@ -611,8 +552,7 @@ false; }
     if(!q) return;
     const up = q.toUpperCase();
     const parts = up.split(/\s+/);
-    const c0 = parts[0], arg = 
-parts.slice(1).join(' ');
+    const c0 = parts[0], arg = parts.slice(1).join(' ');
     if(byId(up)){ showArticle(byId(up)); return; }
     switch(c0){
       case 'HELP': case '?':
@@ -622,8 +562,7 @@ parts.slice(1).join(' ');
         print('  READ <name>     open a topic');
         print('  LINUX           boot a real Linux shell (Debian, in your browser)');
         print('  NETLOGIN        connect Linux to the network via Tailscale');
-        print('  NETKEY <key>    save a Tailscale auth key (NETKEY CLEAR removes 
-it)');
+        print('  NETKEY <key>    save a Tailscale auth key (NETKEY CLEAR removes it)');
         print('  CLS             clear the screen');
         print('  EXIT            leave');
         return;
@@ -638,8 +577,7 @@ it)');
       }
       case 'SEARCH': case 'FIND': case 'S':
         doSearch(arg); return;
-      case 'LINUX': case 'BASH': case 
-'SH': case 'SHELL':
+      case 'LINUX': case 'BASH': case 'SH': case 'SHELL':
         if(window.startLinux) window.startLinux(); return;
       case 'NETLOGIN': case 'NET':
         if(window.netLogin) window.netLogin(); return;
@@ -650,8 +588,7 @@ it)');
       case 'EXIT': document.getElementById('menu-back').click(); return;
       case 'MENU':
         print('');
-        print('  THE DARK CHIEF DINER  -  EST. 1987', 
-'cy');
+        print('  THE DARK CHIEF DINER  -  EST. 1987', 'cy');
         Object.keys(MENU).forEach(showCat);
         return;
     }
@@ -663,8 +600,7 @@ it)');
     const d = document.createElement('div');
     d.appendChild(document.createTextNode(label));
     const a = document.createElement('a');
-    a.href = url; a.target = '_blank'; 
-a.rel = 'noopener'; a.textContent = url;
+    a.href = url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = url;
     d.appendChild(a); out.appendChild(d); page.scrollTop = page.scrollHeight;
   };
   function onOpen(){
@@ -677,8 +613,7 @@ a.rel = 'noopener'; a.textContent = url;
   inp.addEventListener('keydown', e=>{
     if(e.key === 'Enter'){ run(inp.value); inp.value = ''; }
   });
-  
-document.getElementById('term').addEventListener('click', e=>{
+  document.getElementById('term').addEventListener('click', e=>{
     if(!e.target.closest('button') && !window.getSelection().toString()) inp.focus();
   });
 
@@ -690,22 +625,19 @@ document.getElementById('term').addEventListener('click', e=>{
 
 /* ---------- Real Linux in the browser (CheerpX + xterm.js) ---------- */
 (function(){
-  const pane = 
-document.getElementById('lx-pane');
+  const pane = document.getElementById('lx-pane');
   const host = document.getElementById('lx-host');
   const keys = document.getElementById('lx-keys');
   const dosTerm = document.getElementById('term');
   const CX   = 'https://cxrtnc.leaningtech.com/1.2.8/cx.esm.js';
   const DISK = 'wss://disks.webvm.io/debian_large_20230522_5044875331.ext2';
   const XJS  = 'https://cdn.jsdelivr.net/npm/xterm@5.3.0/lib/xterm.js';
-  const XCSS = 
-'https://cdn.jsdelivr.net/npm/xterm@5.3.0/css/xterm.css';
+  const XCSS = 'https://cdn.jsdelivr.net/npm/xterm@5.3.0/css/xterm.css';
   const FIT  = 'https://cdn.jsdelivr.net/npm/xterm-addon-fit@0.8.0/lib/xterm-addon-fit.js';
   const lx = {term:null, cx:null, send:null, booting:false, running:false, ctrl:false};
 
   function loadCss(h){ return new Promise((ok,no)=>{ const l=document.createElement('link'); l.rel='stylesheet'; l.href=h; l.crossOrigin='anonymous'; l.onload=ok; l.onerror=no; document.head.appendChild(l); }); }
-  function loadJs(u){ return new Promise((ok,no)=>{ const e=document.createElement('script'); e.src=u; 
-e.crossOrigin='anonymous'; e.onload=ok; e.onerror=no; document.head.appendChild(e); }); }
+  function loadJs(u){ return new Promise((ok,no)=>{ const e=document.createElement('script'); e.src=u; e.crossOrigin='anonymous'; e.onload=ok; e.onerror=no; document.head.appendChild(e); }); }
 
   function show(){
     pane.style.display = 'flex'; dosTerm.style.display = 'none'; window.__linuxShown = true; fitPane();
@@ -713,8 +645,7 @@ e.crossOrigin='anonymous'; e.onload=ok; e.onerror=no; document.head.appendChild(
   }
   function hide(){
     pane.style.display = 'none'; dosTerm.style.display = ''; window.__linuxShown = false;
-    if(window.matchMedia('(pointer:fine)').matches){ const 
-i=document.getElementById('term-in'); if(i) i.focus(); }
+    if(window.matchMedia('(pointer:fine)').matches){ const i=document.getElementById('term-in'); if(i) i.focus(); }
   }
 
   // keep the pane (and its button bar) above the on-screen keyboard, in any browser
@@ -725,8 +656,7 @@ i=document.getElementById('term-in'); if(i) i.focus(); }
     const w = v ? v.width : window.innerWidth, h = v ? v.height : window.innerHeight;
     pane.style.left = left + 'px';
     pane.style.top = (top + 44) + 'px';
-    pane.style.right = 'auto'; pane.style.bottom = 
-'auto';
+    pane.style.right = 'auto'; pane.style.bottom = 'auto';
     pane.style.width = w + 'px';
     pane.style.height = Math.max(120, h - 44) + 'px';
     const ctrl = document.querySelector('.menu-ctrl');
@@ -749,8 +679,7 @@ i=document.getElementById('term-in'); if(i) i.focus(); }
   }
 
   const KEYMAP = {esc:'\x1b', tab:'\t', up:'\x1b[A', down:'\x1b[B', right:'\x1b[C', left:'\x1b[D'};
-  
-keys.addEventListener('mousedown', e=>e.preventDefault());
+  keys.addEventListener('mousedown', e=>e.preventDefault());
   keys.addEventListener('click', e=>{
     const b = e.target.closest('button[data-k]'); if(!b) return;
     const k = b.dataset.k;
@@ -761,8 +690,7 @@ keys.addEventListener('mousedown', e=>e.preventDefault());
     if(lx.term && k !== 'dos') lx.term.focus();
   });
 
-  function netStatus(t){ const el = document.getElementById('lx-net'); if(el) el.textContent = 'NET: ' + t; 
-}
+  function netStatus(t){ const el = document.getElementById('lx-net'); if(el) el.textContent = 'NET: ' + t; }
   function savedKey(){ try{ return localStorage.getItem('lx-authkey') || ''; }catch(e){ return ''; } }
 
   function netConfig(){
@@ -774,8 +702,7 @@ keys.addEventListener('mousedown', e=>e.preventDefault());
         else if(st === 5){ netStatus('connecting...'); }
         else { netStatus('off'); }
       },
-      netmapUpdateCb: 
-function(map){
+      netmapUpdateCb: function(map){
         try{ lx.ip = map.self.addresses[0]; if(lx.netState === 6) netStatus(lx.ip); }catch(e){}
       },
       loginUrlCb: function(url){
@@ -787,8 +714,7 @@ function(map){
     const key = savedKey();
     if(key) ni.authKey = key;
     return ni;
-  
-}
+  }
 
   window.netLogin = async function(){
     const say = window.dosPrint || function(){};
@@ -800,8 +726,7 @@ function(map){
 
   window.netKey = function(k){
     const say = window.dosPrint || function(){};
-    
-try{
+    try{
       if(!k){ say(savedKey() ? 'An auth key is saved in this browser. NETKEY CLEAR removes it.' : 'Usage: NETKEY <tailscale-auth-key>', 'mg'); return; }
       if(k.toUpperCase() === 'CLEAR'){ localStorage.removeItem('lx-authkey'); say('Auth key removed.'); return; }
       localStorage.setItem('lx-authkey', k);
@@ -809,8 +734,7 @@ try{
     }catch(e){ say('Could not save the key (storage blocked).', 'mg'); }
   };
 
-  window.startLinux = async 
-function(){
+  window.startLinux = async function(){
     if(lx.booting || lx.running){ show(); return; }
     lx.booting = true; show();
     try{
@@ -819,8 +743,7 @@ function(){
         await loadJs(FIT);
         const t = new Terminal({convertEol:true, cursorBlink:true, fontSize:14, fontFamily:'Consolas,"Courier New",monospace', theme:{background:'#000000', foreground:'#fcee09', cursor:'#00f0ff'}});
         const fit = new FitAddon.FitAddon();
-        t.loadAddon(fit); t.open(host); 
-fit.fit();
+        t.loadAddon(fit); t.open(host); fit.fit();
         if(window.matchMedia('(pointer:coarse)').matches) t.resize(t.cols, Math.min(t.rows, 14));
         t.onData(sendStr);
         lx.term = t; t.focus();
@@ -831,8 +754,7 @@ fit.fit();
         t.write('Put coi-serviceworker.js in the same folder as index.html,\r\nthen hard-refresh the page (and allow service workers).\r\n');
         lx.booting = false; return;
       }
-      
-if(!lx.cx){
+      if(!lx.cx){
         t.write('Booting Debian in your browser...\r\nFirst boot downloads the engine; later boots are faster.\r\n');
         const CheerpX = await import(CX);
         const cloud = await CheerpX.CloudDevice.create(DISK);
@@ -840,8 +762,7 @@ if(!lx.cx){
         const overlay = await CheerpX.OverlayDevice.create(cloud, idb);
         const web = await CheerpX.WebDevice.create('');
         const data = await CheerpX.DataDevice.create();
-        lx.cx = await 
-CheerpX.Linux.create({mounts:[
+        lx.cx = await CheerpX.Linux.create({mounts:[
           {type:'ext2', path:'/', dev:overlay},
           {type:'dir', path:'/app', dev:web},
           {type:'dir', path:'/data', dev:data},
@@ -850,8 +771,7 @@ CheerpX.Linux.create({mounts:[
         lx.send = lx.cx.setCustomConsole(buf=>t.write(new Uint8Array(buf)), t.cols, t.rows);
         if(savedKey()) lx.cx.networkLogin().catch(function(e){ console.warn('networkLogin', e); });
       }
-      lx.booting = false; lx.running = 
-true;
+      lx.booting = false; lx.running = true;
       await lx.cx.run('/bin/bash', ['--login'], {
         env:['HOME=/home/user','USER=user','SHELL=/bin/bash','EDITOR=vim','LANG=en_US.UTF-8','LC_ALL=C','TERM=xterm-256color'],
         cwd:'/home/user', uid:1000, gid:1000
@@ -861,8 +781,7 @@ true;
       hide();
       if(window.dosPrint) window.dosPrint('[Linux shell closed. Type LINUX to start a new one.]', 'dim');
     }catch(err){
-      
-console.error(err);
+      console.error(err);
       lx.booting = false; lx.running = false;
       if(lx.term) lx.term.write('\r\n\x1b[31mLinux failed to start: ' + (err && err.message ? err.message : err) + '\x1b[0m\r\n');
     }
@@ -872,16 +791,14 @@ console.error(err);
 /* ---------- Breach protocol minigame (gate to the terminal) ---------- */
 (function(){
   const page = document.getElementById('menu-page');
-  const root = 
-document.getElementById('breach');
+  const root = document.getElementById('breach');
   const intro = document.getElementById('br-intro');
   const game = document.getElementById('br-game');
   const gridEl = document.getElementById('br-grid');
   const bufEl = document.getElementById('br-buf');
   const dmEl = document.getElementById('br-dm');
   const msgEl = document.getElementById('br-msg');
-  const timeEl = 
-document.getElementById('br-time');
+  const timeEl = document.getElementById('br-time');
   const barFill = document.querySelector('#br-bar i');
   const dosTerm = document.getElementById('term');
   const CODES = ['1C','55','BD','E9','7A','FF'], N = 5, BUF = 6, TIME = 60000;
@@ -892,8 +809,7 @@ document.getElementById('br-time');
   function has(buf, d){
     for(let i=0;i+d.length<=buf.length;i++){
       let ok = true;
-      for(let j=0;j<d.length;j++) 
-if(buf[i+j] !== d[j]){ ok = false; break; }
+      for(let j=0;j<d.length;j++) if(buf[i+j] !== d[j]){ ok = false; break; }
       if(ok) return true;
     }
     return false;
@@ -909,8 +825,7 @@ if(buf[i+j] !== d[j]){ ok = false; break; }
     return 0;
   }
 
-  // builds a puzzle that is always solvable: the daemons are cut 
-from a real valid path
+  // builds a puzzle that is always solvable: the daemons are cut from a real valid path
   function gen(){
     for(;;){
       const m = [];
@@ -921,8 +836,7 @@ from a real valid path
       for(let i=1;i<BUF;i++){
         const cand = [];
         if(i % 2 === 1){ for(let rr=0;rr<N;rr++) if(!used.has(rr*N+c)) cand.push([rr,c]); }
-        else { for(let cc=0;cc<N;cc++) if(!used.has(r*N+cc)) 
-cand.push([r,cc]); }
+        else { for(let cc=0;cc<N;cc++) if(!used.has(r*N+cc)) cand.push([r,cc]); }
         if(!cand.length){ ok = false; break; }
         const p = cand[rnd(cand.length)]; r = p[0]; c = p[1]; used.add(r*N+c); path.push(p);
       }
@@ -944,8 +858,7 @@ cand.push([r,cc]); }
       b.className = 'bc ' + (isUsed ? 'used' : live ? 'live' : 'dim');
       if(live) b.addEventListener('click', ()=>pick(r,c));
       gridEl.appendChild(b);
-    
-}
+    }
     bufEl.innerHTML = '';
     for(let i=0;i<BUF;i++){ const d = document.createElement('div'); d.className = 'bs'; d.textContent = G.buf[i] || ''; bufEl.appendChild(d); }
     dmEl.innerHTML = '';
@@ -953,8 +866,7 @@ cand.push([r,cc]); }
       const p = prog(G.buf, d), done = p === d.length;
       const row = document.createElement('div'); row.className = 'dm' + (done ? ' done' : '');
       const sm = document.createElement('small'); sm.textContent = NAMES[i] + (done ? ' - UPLOADED' : ''); row.appendChild(sm);
-      d.forEach((code, k)=>{ const sp 
-= document.createElement('span'); sp.className = 'cd' + (k < p && !done ? ' hit' : ''); sp.textContent = code; row.appendChild(sp); });
+      d.forEach((code, k)=>{ const sp = document.createElement('span'); sp.className = 'cd' + (k < p && !done ? ' hit' : ''); sp.textContent = code; row.appendChild(sp); });
       dmEl.appendChild(row);
     });
   }
@@ -965,8 +877,7 @@ cand.push([r,cc]); }
     if(!G || G.over || G.used.has(r*N+c)) return;
     if(G.mode === 'row' ? r !== G.line : c !== G.line) return;
     G.buf.push(G.m[r][c]); G.used.add(r*N+c);
-    if(G.mode === 'row'){ G.mode = 'col'; G.line = c; } else { G.mode = 
-'row'; G.line = r; }
+    if(G.mode === 'row'){ G.mode = 'col'; G.line = c; } else { G.mode = 'row'; G.line = r; }
     if(G.dm.every(d=>has(G.buf, d))){ win(); return; }
     if(G.buf.length >= BUF){ lose('BUFFER FULL'); return; }
     let any = false;
@@ -978,8 +889,7 @@ cand.push([r,cc]); }
   function win(){
     G.over = true; stop(); render();
     msgEl.innerHTML = '<div class="ok">BREACH SUCCESSFUL // ACCESS GRANTED</div>';
-    setTimeout(unlock, 
-1500);
+    setTimeout(unlock, 1500);
   }
   function lose(why){
     G.over = true; stop(); render();
@@ -992,8 +902,7 @@ cand.push([r,cc]); }
     window.__breachPassed = true;
     root.style.display = 'none';
     dosTerm.style.display = '';
-    if(window.setTrack) 
-window.setTrack('main');
+    if(window.setTrack) window.setTrack('main');
     if(window.matchMedia('(pointer:fine)').matches){ const i = document.getElementById('term-in'); if(i) i.focus(); }
   }
 
@@ -1003,8 +912,7 @@ window.setTrack('main');
     timer = setInterval(()=>{
       if(!G || G.over) return;
       const left = TIME - (performance.now() - G.t0);
-      if(left <= 0){ timeEl.textContent = '0.0'; barFill.style.width = '0%'; lose('TIME EXPIRED'); return; 
-}
+      if(left <= 0){ timeEl.textContent = '0.0'; barFill.style.width = '0%'; lose('TIME EXPIRED'); return; }
       timeEl.textContent = (left/1000).toFixed(1);
       barFill.style.width = (left/TIME*100) + '%';
     }, 100);
@@ -1017,8 +925,7 @@ window.setTrack('main');
   }
 
   document.getElementById('br-start').addEventListener('click', ()=>{
-    intro.style.display = 'none'; 
-game.style.display = '';
+    intro.style.display = 'none'; game.style.display = '';
     if(window.setTrack) window.setTrack('hack');
     newGame();
   });
